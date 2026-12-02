@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu Nome | Portfolio de Jogos Digitais</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="port.css">
+</head>
+<body>
+
+    <div class="stars-bg"></div>
+
+    <!-- MENU DE NAVEGAÇÃO FIXO NO TOPO -->
+    <nav class="navbar">
+        <div class="nav-logo">Laura Rezende</div>
+        <div class="nav-links">
+            <a href="#about">Sobre</a>
+            <a href="#projects">Projetos</a>
+            <a href="#skills">Habilidades</a>
+            <a href="#tools">Ferramentas</a>
+            <a href="#contact">Contato</a>
+        </div>
+    </nav>
+
+    <!-- BANNER PRINCIPAL DE ENTRADA -->
+    <header class="main-hero">
+        <h1 class="hero-title">PORTFOLIO</h1>
+        <p class="hero-subtitle">| artista | Animadora | Roteirista |</p>
+    </header>
+
+    <!-- CONTAINER PRINCIPAL DO SITE GRANDE -->
+    <div class="portfolio-container">
+
+        <!-- TÓPICO 1: SOBRE MIM (AGORA COM PAINÉIS ESTILO MANGÁ/COMIC) -->
+        <section id="about" class="topic-section">
+            <div class="topic-text">
+                <span class="topic-tag">Sobre mim</span>
+                <h2>Quem Sou</h2>
+                <p>Estudante do 4º semestre de Jogos Digitais na FATEC. encino medio completo com Técnica em Informática integrado.</p>
+                <p>Com forte base técnica e paixão artística, foco no desenvolvimento de experiências imersivas através da junção de roteiro estruturado e artes em movimento.</p>
+            </div>
+            
+            <!-- CONTÊINER DOS TRÊS PAINÉIS (Inspirado na sua imagem de referência) -->
+            <div class="topic-art-comic">
+                <div class="comic-panel-container">
+            
+
+                      <!-- Painel 1: Foto Real -->
+                    <div class="comic-panel panel-real">
+                        <img src="foto real minha.jpeg" alt="Versão Real" onerror="this.className='comic-fallback'">
+                        <div class="panel-overlay"><span></span></div>
+                    </div>
+                    
+                    <!-- Painel 3: Versão Ilustração 2D -->
+                    <div class="comic-panel panel-2d">
+                        <img src="laura fox 2d.png" alt="Versão 2D" onerror="this.className='comic-fallback'">
+                        <div class="panel-overlay"><span></span></div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+
+               <!-- TÓPICO 2: PROJETOS INTEGRADORES -->
+        <section id="projects" class="topic-section-grid">
+            <div class="topic-header-center">
+                <span class="topic-tag">projetos</span>
+                <h2>Projetos Integradores (FATEC)</h2>
+                <p>Jogos desenvolvidos ao longo dos semestres. Em cada um deles, atuei diretamente no roteiro, animação e arte do jogo.</p>
+            </div>
+            
+            <!-- GRADE DE 2 EM CIMA E 2 EM BAIXO -->
+            <div class="projects-2x2-grid">
+                
+                <!-- JOGO 1 -->
+                <div class="project-box-card">
+                    <!-- FIGURINHA PNG DO PERSONAGEM (Substitua 'personagem1.png') -->
+                    <img src="tortuguita figu.gif" alt="Personagem 1" class="sticker-character char-left" onerror="this.style.display='none';">
+                    
+                    <div class="pj-banner">
+                        <img src="imagem capa fyp.jpeg" alt="Screenshot Jogo 1" onerror="this.className='thumb-placeholder'">
+                        <span class="status-tag status-posted">Disponível</span>
+                    </div>
+                    <div class="pj-body">
+                        <h3>Projeto Integrador I: Feed your pets.</h3>
+                        <p class="pj-roles">Roteiro • Animação • Arte</p>
+                        <p class="pj-synopsis"><strong>História:</strong> o jogador esqueceu de alimentar seus pets, agora precisa sobreviver 5 noites.</p>
+                        <a href="https://pedro-darkness.itch.io/fyp" target="_blank" class="btn-pj-link">Acessar Jogo ↗</a>
+                    </div>
+                </div>
+
+                <!-- JOGO 2 (AINDA NÃO POSTADO) -->
+                <div class="project-box-card pj-opaque">
+                    <!-- FIGURINHA PNG DO PERSONAGEM (Substitua 'personagem2.png') -->
+                    <img src="neko figu.png" alt="Personagem 2" class="sticker-character char-right" onerror="this.style.display='none';">
+                    
+                    <div class="pj-banner">
+                        <img src="imagem capa cat.jpeg" alt="Screenshot Jogo 2" onerror="this.className='thumb-placeholder'">
+                        <span class="status-tag status-not-posted">Não Postado</span>
+                    </div>
+                    <div class="pj-body">
+                        <h3>Projeto Integrador II</h3>
+                        <p class="pj-roles">Roteiro • Animação • Arte</p>
+                        <p class="pj-synopsis"><strong>História:</strong> o gato após ter seu templo destruido se tornou um bakeneko e aproveitando-se disso, um Itsumade libertado pela destruição do templo devorou seu rabo para roubar seus poderes.</p>
+                    </div>
+                </div>
+
+                <!-- JOGO 3 -->
+                <div class="project-box-card">
+                    <!-- FIGURINHA PNG DO PERSONAGEM (Substitua 'personagem3.png') -->
+                    <img src="personagem3.png" alt="Personagem 3" class="sticker-character char-left" onerror="this.style.display='none';">
+                    
+                    <div class="pj-banner">
+                        <img src="capa wint.jpeg" alt="Screenshot Jogo 3" onerror="this.className='thumb-placeholder'">
+                        <span class="status-tag status-posted">Disponível</span>
+                    </div>
+                    <div class="pj-body">
+                        <h3>Projeto Integrador III: Winter Dopinganger</h3>
+                        <p class="pj-roles">Roteiro • Animação • Arte</p>
+                        <p class="pj-synopsis"><strong>História:</strong> você é o responsável por fazer exame de dopping nos participantes das olimpíadas de inverno de 2026, mas não terá que lidar somente com atletas normais, alguns seres estão infiltrados entre eles.</p>
+                        <a href="https://midnight-offspring.itch.io/wd" target="_blank" class="btn-pj-link">Acessar Jogo ↗</a>
+                    </div>
+                </div>
+
+                <!-- JOGO 4 -->
+                <div class="project-box-card">
+                    <!-- FIGURINHA PNG DO PERSONAGEM (Substitua 'personagem4.png') -->
+                    <img src="personagem4.png" alt="Personagem 4" class="sticker-character char-right" onerror="this.style.display='none';">
+                    
+                    <div class="pj-banner">
+                        <img src="imag capa jura.jpeg" alt="Screenshot Jogo 4" onerror="this.className='thumb-placeholder'">
+                        <span class="status-tag status-posted">Disponível</span>
+                    </div>
+                    <div class="pj-body">
+                        <h3>Projeto Integrador IV: Jurassic Nightmare</h3>
+                        <p class="pj-roles">Roteiro • Animação • Arte</p>
+                        <p class="pj-synopsis"><strong>História:</strong> Uma criança tem pesadelos com dinossauros após ler os livros de Jurassic Park achando que eles seriam parecidos com os filmes.</p>
+                        <a href="https://midnight-offspring.itch.io/jurassic-nightmare" target="_blank" class="btn-pj-link">Acessar Jogo ↗</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+       <!-- TÓPICO 2.5: JOGOS ANALÓGICOS (AGORA COM DECK DE 10 CARTAS) -->
+        <section id="analog-games" class="topic-section reverse">
+            <div class="topic-text">
+                <span class="topic-tag">02.5 // ANALOG DESIGN</span>
+                <h2>Card Games & Projetos Analógicos</h2>
+                <p>Desenvolvido como projeto especial no primeiro semestre da FATEC, criamos um jogo de cartas físico completo.</p>
+                <p><strong>Meu Papel Artístico:</strong> Fui a única responsável por toda a identidade visual das cartas, criando as ilustrações exclusivas de cada personagem e definindo o design de interface (UI) do deck para garantir uma boa jogabilidade.</p>
+                
+                <div class="card-game-story">
+                    <h3> A História do Jogo</h3>
+                    <p>Substitua este parágrafo pelo resumo da história do seu jogo de cartas. Qual é o universo do jogo? Existe um conflito entre facções, uma jornada mágica ou um mistério a ser desvendado pelas cartas do deck?</p>
+                </div>
+                
+                <div class="tools-flex-layout" style="margin-top: 15px;">
+                    <span class="badge-software">Ilustração 2D</span>
+                    <span class="badge-software">Design de Cartas (UI)</span>
+                    <span class="badge-software">pixel art</span>
+                </div>
+            </div>
+
+            <!-- O GRANDE LEQUE DE 10 CARTAS DO JOGO -->
+            <div class="topic-art-cards">
+                <div class="deck-fan-container">
+                    <!-- Gerando as 10 cartas encadeadas -->
+                    <div class="fan-card deck-c1"><img src="cartaRei.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c2"><img src="cartaRaD.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c3"><img src="cartaRaL.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c4"><img src="cartaCorin.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c6"><img src="carta2.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c7"><img src="carta3.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c9"><img src="carta4.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c10"><img src="carta5.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c15"><img src="carta11.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c17"><img src="carta13.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c18"><img src="cartaM1.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c19"><img src="cartaM2.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c20"><img src="cartaM3.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c21"><img src="cartaM4.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c22"><img src="cartaM5.jpeg" onerror="this.className='card-back-fallback'"></div>
+                    <div class="fan-card deck-c22"><img src="cartaM6.jpeg" onerror="this.className='card-back-fallback'"></div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- TÓPICO 3: HABILIDADES ARTÍSTICAS -->
+        <section id="skills" class="topic-section">
+            <div class="topic-text">
+                <span class="topic-tag">HABILIDADES ARTÍSTICAS</span>
+                <h2>Habilidades de Design & Animação</h2>
+                <p>Minha produção transita por diferentes vertentes visuais necessárias para o mercado de games:</p>
+                <ul class="skills-large-list">
+                    <li><strong>Pixel Art:</strong> Criação de tilesets, cenários e animações completas de sprites frame-a-frame.</li>
+                    <li><strong>Animação 2D:</strong> Rigging e animações fluidas para personagens de jogos de plataforma ou RPG.</li>
+                    <li><strong>Modelagem & Animação 3D:</strong> Estruturação de malhas limpas prontas para engines de jogos.</li>
+                </ul>
+            </div>
+            <div class="topic-art">
+                <!-- Coloque aqui sua melhor Pixel Art ou render 3D em destaque -->
+                <img src="prota jurasik.png" alt="Ilustração de Habilidades" onerror="this.className='art-placeholder'">
+            </div>
+        </section>
+        
+          <!-- TÓPICO 3.5: GALERIA / SKETCHBOOK -->
+        <section id="gallery" class="topic-section">
+            <div class="topic-text">
+                <span class="topic-tag"> SKETCHBOOK</span>
+                <h2>Galeria Visual</h2>
+                <p>Uma seleção de estudos, ilustrações conceituais e artes autorais explorando técnicas de Pixel Art, modelagem 3D e renderização 2D.</p>
+                
+                <!-- Grade de Imagens (Seus desenhos) -->
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="ariranha imagem.png" alt="Arte 2D Character" onerror="this.style.background='#121216'">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="quarto_pesadelo fyp.gif" alt="Pixel Art Sprite" onerror="this.style.background='#121216'">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="frank 3d.png" alt="Render 3D Cenário" onerror="this.style.background='#121216'">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="arte a mão.jpeg" alt="Sketch Conceitual" onerror="this.style.background='#121216'">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TÓPICO 4: FERRAMENTAS -->
+        <section id="tools" class="topic-section reverse">
+            <div class="topic-text">
+                <span class="topic-tag">ferramentas</span>
+                <h2>Principais ferramentas</h2>
+                <p>Principais ferramentas que utilizo diariamente no fluxo de produção artística e de programação:</p>
+                <div class="tools-flex-layout">
+                    <span class="badge-software">piskel</span>
+                    <span class="badge-software">krita</span>
+                    <span class="badge-software">Blender</span>
+                    <span class="badge-software">Unity</span>
+                    <span class="badge-software">Java</span>
+                    <span class="badge-software">HTML & CSS</span>
+                    <span class="badge-software">c#</span>
+                    <span class="badge-software">c++</span>
+                </div>
+            </div>
+            <div class="topic-art">
+                <!-- Coloque aqui uma arte no estilo "suas ferramentas de desenho" -->
+                <img src="icones habilit.png" alt="Ilustração de Ferramentas" onerror="this.className='art-placeholder'">
+            </div>
+        </section>
+
+                <!-- TÓPICO 5: CONTATO & RODAPÉ -->
+        <section id="contact" class="topic-section">
+            <div class="topic-text">
+                <span class="topic-tag">Contato</span>
+                <h2>Contato & Redes</h2>
+                <p>Estou em busca de oportunidades de estágio e projetos freelance. Vamos criar algo incrível juntos?</p>
+                <div class="contact-links-vertical">
+                    <a href="mailto:seu-email@email.com">📧 seu-email@email.com</a>
+                    <a href="#" target="_blank">🔗 LinkedIn</a>
+                    <a href="#" target="_blank">🐙 GitHub</a>
+                    <a href="#" target="_blank">🎨 ArtStation / Behance</a>
+                </div>
+            </div>
+            <div class="topic-art">
+                <img src="laura fox pixel.jpeg" alt="Ilustração de Contato" onerror="this.className='art-placeholder'">
+            </div>
+        </section>
+
+        <!-- AVISO DE RODAPÉ (DIREITOS DAS ARTES) -->
+        <footer class="portfolio-footer">
+            <div class="footer-divider"></div>
+            <p class="footer-copyright">&copy; 2026 Laura R. Todos os direitos reservados.</p>
+            <p class="footer-disclaimer">⚠️ <strong>Aviso:</strong> Todas as ilustrações, pixel arts, modelos 3D, animações e personagens exibidos neste portfólio foram integralmente criados e desenvolvidos por mim.</p>
+        </footer>
+
+
+    </div>
+
+    <!-- ARQUIVO JAVASCRIPT SEPARADO -->
+    <script src="port.js"></script>
+</body>
+</html>
